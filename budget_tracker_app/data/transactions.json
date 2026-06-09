@@ -16,5 +16,11 @@
     "category": "eten",
     "description": "mcdonals",
     "amount": -30.0
+  },
+  {
+    "date": "2026-06-09",
+    "category": "eten",
+    "description": "school kantine",
+    "amount": -1.65
   }
 ]
