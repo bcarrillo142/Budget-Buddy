@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-5-25",
+    "category": "loon",
+    "description": "YAYA Works",
+    "amount": 2005.0
+  },
+  {
+    "date": "2026-6-5",
+    "category": "entertainment",
+    "description": "Tickets voor bryson tiller",
+    "amount": -160.0
+  },
+  {
+    "date": "2026-5-30",
+    "category": "eten",
+    "description": "mcdonals",
+    "amount": -30.0
+  }
+]
